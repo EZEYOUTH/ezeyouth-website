@@ -1,0 +1,1820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Youth Empowerment & Skills Training in Uganda | Ezeyouth Empowerment</title>
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f4f4f4;
+  scroll-behavior:smooth;
+  padding-bottom:80px;
+}
+
+
+header{
+  background:#ff6600;
+  color:white;
+  padding:10px 2%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  transition:0.3s;
+}
+header.scrolled{
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+.logo-title{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.logo{
+  height:90px;
+  width:90px;
+}
+header h5{
+  color:#FFF;
+  margin:0;
+  font-size:25px;
+  font-weight:bold; 
+}
+nav a{
+  display:inline-block;
+  background:#003C50; 
+  color:white;
+  text-decoration:none;
+  margin:0 8px;
+  padding:8px 14px;
+  border-radius:20px;
+  font-weight:bold;
+  transition:0.3s;
+  backdrop-filter:blur(5px);
+}
+nav a:hover{
+  color:#2ecc71;
+}
+
+#team img {
+  width:120px;
+  height:120px;
+  object-fit:cover;
+  border:3px solid #ff6600;
+}
+
+.hero{
+  height:80vh;
+  min-height:400px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  text-align:center;
+  font-size:60px;
+  font-weight:bold;
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  transition:background 1.5s ease-in-out;
+
+ 
+  text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+}
+
+
+section{
+  padding:60px 10%;
+  background:white;
+  margin-bottom:10px;
+}
+h2{color:#003C50;}
+h3{color:#ff6600;}
+h4{color:#fff;}
+
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.card{
+  background:#eafaf1;
+  padding:20px;
+  border-radius:8px;
+  box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+.card:hover,.course-category li:hover{
+  animation:shake 0.5s infinite;
+}
+@keyframes shake{
+  0%{transform:translate(1px,1px)}
+  25%{transform:translate(-1px,2px)}
+  50%{transform:translate(-3px,1px)}
+  75%{transform:translate(3px,1px)}
+  100%{transform:translate(1px,-2px)}
+}
+
+.card img{
+display:block;
+margin-bottom:10px;
+}
+
+.counter{
+  font-size:40px;
+  color:#003C50;
+  font-weight:bold;
+}
+
+
+.course-category{
+  background:#003C50;
+  padding:10px;
+  border-radius:5px;
+  flex:1 1 220px;
+}
+.course-category ul{
+  list-style:none;
+  padding:0;
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+.course-category li{
+  background:#eafaf1;
+  padding:8px;
+  border-radius:5px;
+  text-align:center;
+  cursor:pointer;
+}
+
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:15px;
+}
+.gallery img{
+  width:100%;
+  border-radius:8px;
+}
+
+
+.forms-container{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  justify-content:center;
+  align-items:stretch;
+}
+.forms-container form{
+  flex:1 1 300px;
+  background:#fff;
+  padding:20px;
+  border-radius:8px;
+  box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+input,textarea,select{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border-radius:5px;
+  border:1px solid #ccc;
+}
+button{
+  background:#ff6600;
+  color:white;
+  border:none;
+  padding:12px 18px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:all 0.4s ease;
+  position:relative;
+  overflow:hidden;
+}
+
+.title-text{
+  display:flex;
+  flex-direction:column;
+  line-height:1.2;
+}
+
+.slogan{
+  font-size:14px;
+  font-weight:bold;
+  color:#fff;
+  opacity:0.9;
+  letter-spacing:1px;
+}
+
+
+.slogan::after{
+  content:"";
+  display:block;
+  width:40%;
+  height:2px;
+  margin-top:3px;
+}
+
+button:hover{
+  background:#003C50;
+  box-shadow:0 0 10px  purple, 
+             0 0 20px purple, 
+             0 0 40px blue;
+  transform:scale(1.08);
+  border-radius:30px;
+}
+
+
+button::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:-100%;
+  width:100%;
+  height:100%;
+  background:linear-gradient(120deg, transparent, rgba(255,255,255,0.6), transparent);
+  transition:0.5s;
+}
+
+button:hover::before{
+  left:100%;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 15px;
+  font-weight:bold;
+  padding:8px 12px;
+  border-radius:6px;
+  transition:0.3s;
+ 
+}
+
+nav a:hover{
+  color:#fff;
+  border-radius:20px;
+
+  animation:neonGlow 1.2s infinite alternate;
+}
+
+
+@keyframes neonGlow{
+  0%{
+    box-shadow:
+      0 0 5px #00BFFF,
+      0 0 10px #00BFFF,
+      0 0 20px #00BFFF;
+  }
+  50%{
+    box-shadow:
+      0 0 10px #00BFFF,
+      0 0 20px #ff6600,
+      0 0 40px #ff6600;
+  }
+  100%{
+    box-shadow:
+      0 0 5px #2ecc71,
+      0 0 15px #2ecc71,
+      0 0 30px #2ecc71;
+  }
+}
+
+.map{
+  width:100%;
+  height:400px;
+  border:none;
+  margin-top:20px;
+}
+
+
+.whatsapp{
+  position:fixed;
+  right:20px;
+  bottom:90px;
+  background:#25D366;
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:1002;
+}
+button::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:-100%;
+  width:100%;
+  height:100%;
+  background:linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.6),
+    transparent
+  );
+  transition:0.5s;
+}
+
+button:hover::before{
+  left:100%;
+}
+
+.marquee{
+  position:fixed;
+  bottom:0;
+  left:1px;
+  width:100%;
+  display:flex;
+  align-items:center;
+  gap:0;
+  overflow:hidden;
+  z-index:999;
+  background:#ff6600;
+  height:60px;
+}
+.marquee-logo{
+  position:relative;
+  z-index:2;
+  background:#ff6600;
+  padding:0 10px;
+  display:flex;
+  align-items:center;
+  left:5px;
+}
+.slogan{
+  animation:fadeIn 2s ease;
+}
+.slogan{
+  text-shadow:0 0 5px purple;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(10px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+.marquee-logo img{
+  height:50px;
+  width:50px;
+  left:30px;
+}
+.marquee-wrapper{
+  flex:2;
+  right:20px;
+  position:relative;
+  overflow:hidden;
+  height:60px;
+}
+.marquee-text{
+  position:absolute;
+  white-space:nowrap;
+  animation:scroll 36s linear infinite;
+  font-weight:bold;
+  color:white;
+  padding-left:-100%;
+  top:50%;
+  transform:translateY(-50%);
+}
+@keyframes scroll{
+  0%{ left:100%; opacity:0; }
+  10%{ opacity:1; }
+  90%{ opacity:1; }
+  100%{ left:-100%; opacity:0; }
+}
+
+.team-card {
+  text-align: center;
+  padding: 25px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+}
+@media(max-width:768px){
+  nav{
+    display:none;
+  }
+}
+.register-btn{
+  position:fixed;
+  left:30px;
+  bottom:160px; 
+  background:#ff6600;
+  color:white;
+  padding:14px 20px;
+  border-radius:30px;
+  font-weight:bold;
+  text-decoration:none;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+  z-index:1002;
+  transition:0.3s;
+  animation:pulse 2s infinite;
+}
+
+.register-btn:hover{
+  background:#003C50;
+  transform:scale(1.1);
+}
+@media(max-width:768px){
+  nav{
+    display:none;
+  }
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(255,102,0,0.7);}
+  70%{box-shadow:0 0 0 15px rgba(255,102,0,0);}
+  100%{box-shadow:0 0 0 0 rgba(255,102,0,0);}
+}
+
+#cookie-consent {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  background: #003C50;
+  color: #fff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 5000;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+  animation: fadeInUp 0.5s ease;
+}
+
+#cookie-consent p {
+  margin: 0;
+  flex: 1 1 250px;
+  font-size: 14px;
+}
+
+.cookie-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.cookie-buttons button {
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.accept-btn {
+  background: #ff6600;
+  color: #fff;
+}
+
+.reject-btn {
+  background: #ccc;
+  color: #000;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.team-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 15px auto; 
+  border: 4px solid #ff6600;
+}
+#search-box {
+  position: fixed !important;
+  top: 120px;
+  right: 20px;
+  background: #003C50;
+  padding: 10px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  z-index: 3000; 
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+#search-box input {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+  outline: none;
+  width: 160px;
+}
+
+#search-box button {
+  margin-left: 8px;
+  background: #ff6600;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  color: white;
+}
+#clock-box{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  font-size:10px;
+  font-weight:bold;
+  color: white;
+}
+
+#greeting{
+  font-weight:bold;
+  font-size:14px;
+}
+
+#clock-date{
+  background: #00BFFF;
+  padding:5px 10px;
+  border-radius:6px;
+  font-size:14px;
+  margin-top:3px;
+  right:40px;
+}
+#blog .card {
+  background:#fff;
+  border-left:5px solid #ff6600;
+  transition:0.3s;
+}
+#about-vision-mission {
+  padding: 60px 5%;
+  background: #f9f9f9;
+}
+
+.avm-container {
+  display: flex;
+  gap: 15px;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: nowrap; 
+}
+
+.avm-box {
+  flex: 0 0 26%; 
+  background: white;
+  padding: 18px; 
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.center-box {
+  transform: scale(1.03); 
+}
+
+.avm-box:hover {
+  transform: translateY(-8px);
+}
+
+
+.avm-box h3 {
+  color: #003C50;
+  margin-bottom: 10px;
+}
+
+@media(max-width:768px){
+  .avm-container {
+    flex-direction: column;
+  }
+
+  .center-box {
+    transform: none;
+  }
+}
+#blog .card:hover {
+  transform:translateY(-5px);
+    
+
+}
+
+.read-more {
+  display:inline-block;
+  margin-top:10px;
+  color:#ff6600;
+  font-weight:bold;
+  text-decoration:none;
+}
+#services h3,
+#why-us h3 {
+    color: #00BFFF; 
+}
+
+footer{
+  background:#0b4f6c;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+
+#programs ul {
+  padding-left: 18px;
+  margin: 10px 0;
+}
+
+#programs li {
+  margin-bottom: 6px;
+}
+
+</style>
+<script>
+
+document.getElementById("newsletterForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  const statusEl = document.getElementById("newsletterStatus");
+statusEl.innerText = "Submitting...";
+
+  const SERVICE_ID = "service_EZEYOUTHEMPOWERMENT"; 
+  const TEMPLATE_ID = "template_newsletter"; 
+  emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, this)
+    .then(function(){
+      statusEl.innerText = "Subscribed successfully!";
+      document.getElementById("newsletterForm").reset();
+    }, function(error){
+      statusEl.innerText = "Failed to subscribe. Try again.";
+      console.log(error);
+    });
+    
+});
+
+</script>
+
+<script>
+document.getElementById("donateBtn").addEventListener("click", function() {
+    const method = document.getElementById("donation-method").value;
+
+    if(!method){
+        alert("Please select a donation method.");
+        return;
+    }
+
+    let url = "";
+
+    if(method === "momo") {
+       
+        url = "https://mtnmoney.co.ug/pay?number=+256789030725&amount=100USD";
+    } else if(method === "visa") {
+     
+        url = "https://www.paypal.com/donate?hosted_button_id=YOUR_BUTTON_ID";
+    }
+
+
+    window.location.href = url;
+});
+
+</script>
+<script>
+function handleSearch() {
+  const input = document.getElementById("searchInput");
+  const query = input.value.trim();
+
+  if (!query) return;
+
+
+  let searches = JSON.parse(localStorage.getItem("ezeyouth_searches")) || [];
+
+  searches.push({
+    keyword: query,
+    time: new Date().toLocaleString()
+  });
+
+  localStorage.setItem("ezeyouth_searches", JSON.stringify(searches));
+
+  console.log("Saved search:", query);
+
+  
+  highlightText(query);
+
+  input.value = "";
+}
+
+
+function highlightText(text) {
+  const bodyText = document.body.innerHTML;
+  const regex = new RegExp(`(${text})`, "gi");
+
+  document.body.innerHTML = bodyText.replace(regex, `<span style="background:yellow;">$1</span>`);
+}
+</script>
+<script>
+function updateClock() {
+  const now = new Date();
+
+  const options = { timeZone: "Africa/Kampala" };
+
+  const date = now.toLocaleDateString("en-UG", {
+    ...options,
+    weekday: 'short',
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric'
+  });
+
+  const time = now.toLocaleTimeString("en-UG", options);
+
+  const hour = new Date().toLocaleString("en-US", {
+    timeZone: "Africa/Kampala",
+    hour: "numeric",
+    hour12: false
+  });
+
+  let greeting = "";
+  if (hour < 12) greeting = "Good Morning ☀️";
+  else if (hour < 18) greeting = "Good Afternoon 🌤️";
+  else greeting = "Good Evening 🌙";
+
+  document.getElementById("clock-date").innerHTML = date + " | " + time;
+  document.getElementById("greeting").innerHTML = greeting;
+}
+
+
+setInterval(updateClock, 1000);
+updateClock();
+</script>
+<script>
+function acceptCookies() {
+  localStorage.setItem("cookieConsent", "accepted");
+  document.getElementById("cookie-consent").style.display = "none";
+}
+
+function rejectCookies() {
+  localStorage.setItem("cookieConsent", "rejected");
+  document.getElementById("cookie-consent").style.display = "none";
+}
+
+window.addEventListener("load", function () {
+  const consent = localStorage.getItem("cookieConsent");
+  if (consent) {
+    document.getElementById("cookie-consent").style.display = "none";
+  }
+});
+</script>
+<meta name="description" content="Ezeyouth Empowerment Uganda offers hands-on skills training, entrepreneurship programs, and digital courses for youth and women in Kampala. Start your business today.">
+
+<meta name="keywords" content="youth empowerment Uganda, skills training Kampala, entrepreneurship Uganda, vocational training Uganda,youth empowerment programs in Uganda, hands-on skills training in Kampala, how to start a small business in Uganda, entrepreneurship training for youth in Uganda, vocational courses in Kampala Uganda, affordable skills training for women in Uganda, digital marketing training in Kampala, practical business training Uganda digital skills Uganda, business training Kampala">
+
+<meta name="author" content="Ezeyouth Empowerment Uganda">
+
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Ezeyouth Empowerment Uganda">
+<meta property="og:description" content="Hands-on skills training and entrepreneurship programs for youth and women in Uganda.">
+<meta property="og:type" content="website">
+<meta name="geo.region" content="UG">
+<meta name="geo.placename" content="Kampala">
+<meta name="geo.position" content="0.3476;32.5825">
+<meta name="ICBM" content="0.3476, 32.5825">
+
+<meta name="location" content="Kampala, Uganda">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Ezeyouth Empowerment Uganda",
+  "url": "https://www.ezeyouthempowerment.com",
+  "logo": "https://logo.png",
+  "description": "Hands-on digital skills and entrepreneurship training for youth and women in Kampala Uganda.",
+  "telephone": "+256789030725",
+  "email": "entre-shipcentre@mubs.ac.ug",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kampala",
+    "addressCountry": "UG"
+  },
+  "sameAs": [
+    "https://facebook.com",
+    "https://instagram.com",
+    "https://tiktok.com"
+  ],
+  "areaServed": {
+    "@type": "Place",
+    "name": "Uganda"
+    
+  }
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("_USER_ID"); 
+  })();
+  
+</script>
+</head>
+<body>
+
+<header id="header">
+  <div class="logo-title">
+  <img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/f12d284a545ec5e4ca87f0fb41ba0ebb_cf2415bd-ca26-4130-b410-0a2c04653de7_thumb.webp?ts=1776161211" class="logo">
+<a class="register-btn" href="https://forms.gle/zLVse4FchGfx7zAY8" target="_blank" style="text-decoration:none">
+  Register for Training
+</a>
+ 
+<div id="cookie-consent">
+  <p>
+    🍪 We use cookies to improve your experience and to show relevant ads. 
+    By using our website, you agree to our cookie policy.
+  </p>
+
+  <div class="cookie-buttons">
+    <button class="accept-btn" onclick="acceptCookies()">Accept</button>
+    <button class="reject-btn" onclick="rejectCookies()">Reject</button>
+  </div>
+</div>
+
+  <div class="title-text">
+    <h5>EZEYOUTH EMPOWERMENT UGANDA</h5>
+    <span class="slogan">Empowering Youth with Digital Skills for a Smarter Future</span>
+  </div>
+</div>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#courses">Courses</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+  <a href="#programs">Programs</a>
+  <a href="https://ezekielgraphicsmedia.blogspot.com" target="_blank">Blog</a>
+    <a href="#Up-coming-Digital-skills-trainings">New Trainings</a>
+
+  
+</nav>
+
+  <div id="clock-box">
+    <span id="greeting"></span>
+    <span id="clock-date"></span>
+  </div>
+</header>
+
+<div class="hero" id="home">
+“Empowering Youth with Digital Skills for a Smarter Future”<br>Secure Your Spot Now
+</div><div>
+
+
+<section id="about-vision-mission">
+  <h2 style="text-align:center;">Who We Are</h2>
+
+  <div class="avm-container">
+
+   
+    <div class="avm-box">
+      <h3>🌍 Our Vision</h3>
+      <p>
+        To become a leading youth empowerment hub in Africa where every young person has access to skills, opportunities, and support to achieve economic independence and transform their community.
+      </p>
+    </div>
+
+   
+    <div class="avm-box center-box">
+      <h3>About Us</h3>
+      <p>
+        Ezeyouth Empowerment Uganda is a leading provider of youth empowerment programs, offering hands-on skills training focused on practical and income-generating opportunities.
+
+        We specialize in digital skills training including graphic design, digital marketing, and web development, helping young people and women gain employable and entrepreneurial skills.
+
+        Our programs guide individuals to start small businesses through real-world training, mentorship, and business development support.
+      </p>
+    </div>
+
+    
+    <div class="avm-box">
+      <h3>🚀 <strong>Our Mission</strong></h3>
+      <p>
+        To empower youth and women in Uganda with practical, income-generating skills, entrepreneurship knowledge, and digital tools that enable them to create sustainable businesses and improve their livelihoods.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+</section>
+<section id="programs">
+  <h2 style="text-align:center;">Our Programs</h2>
+  <p style="text-align:center; max-width:700px; margin:auto;">
+    We design and deliver structured youth empowerment programs focused on practical skills, entrepreneurship, and income generation across Uganda.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Digital Skills Training Program</h3>
+      <p>
+        Intensive hands-on training in graphic design, digital marketing, and web development. 
+        Participants gain practical experience and learn how to monetize their skills online.
+      </p>
+      <ul>
+        <li>Graphic Design</li>
+        <li>Digital Marketing</li>
+        <li>Website Development</li>
+      </ul>
+      <button onclick="window.open('https://forms.gle/zLVse4FchGfx7zAY8')">
+        Apply Now
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Entrepreneurship & Business Development</h3>
+      <p>
+        We equip youth with the knowledge and tools to start and grow small businesses using locally available resources.
+      </p>
+      <ul>
+        <li>Business Planning</li>
+        <li>Branding & Marketing</li>
+        <li>Financial Management</li>
+      </ul>
+      <button onclick="window.open('https://forms.gle/zLVse4FchGfx7zAY8')">
+        Join Program
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Vocational & Practical Skills Training</h3>
+      <p>
+        Hands-on training in income-generating skills for youth and women to promote self-employment.
+      </p>
+      <ul>
+        <li>Bakery & Fast Food Production</li>
+        <li>Liquid Soap & Detergent Making</li>
+        <li>Hair Dressing & Tailoring</li>
+      </ul>
+      <button onclick="window.open('https://forms.gle/zLVse4FchGfx7zAY8')">
+        Register
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Community Outreach Programs</h3>
+      <p>
+        We partner with communities, schools, and organizations to deliver training directly to underserved groups.
+      </p>
+      <ul>
+        <li>School Trainings</li>
+        <li>Youth Group Workshops</li>
+        <li>Women Empowerment Sessions</li>
+      </ul>
+      <button onclick="window.location.href='#contact'">
+        Partner With Us
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Mentorship & Startup Support</h3>
+      <p>
+        Ongoing mentorship and guidance to help trainees launch and sustain their businesses successfully.
+      </p>
+      <ul>
+        <li>1-on-1 Coaching</li>
+        <li>Business Advisory</li>
+        <li>Market Linkages</li>
+      </ul>
+      <button onclick="window.location.href='#contact'">
+        Get Support
+      </button>
+    </div>
+
+  </div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<section id="services">
+<h2>Our Digital Skills Training & Youth Empowerment Services in and Around Kampala Uganda</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://img.icons8.com/color/48/training.png">
+<h3>Hands-On Digital Skills Training</h3>
+<p>
+We provide practical <strong>digital skills training in Kampala Uganda</strong> including graphic design, 
+digital marketing, and web development. Our programs are designed to help youth gain real-world, 
+income-generating skills.
+</p>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/color/60/conference-call.png">
+<h3>Corporate & Institutional Training Programs</h3>
+<p>
+We deliver customized <strong>skills training programs for organizations in Uganda</strong>, including NGOs, 
+schools, and community groups, focusing on entrepreneurship and digital transformation.
+</p>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/color/60/laptop.png">
+<h3>Online Entrepreneurship & Digital Courses</h3>
+<p>
+Join our flexible <strong>online digital skills and entrepreneurship training in Uganda</strong>. 
+Learn how to start and grow a business using digital tools from anywhere.
+</p>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/color/60/group-foreground-selected.png">
+<h3>Youth & Women Empowerment Programs</h3>
+<p>
+Our <strong>youth empowerment programs in Uganda</strong> focus on equipping young people and women 
+with practical skills, business knowledge, and financial independence opportunities.
+</p>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/color/60/online-store.png">
+<h3>Digital Products & Learning Resources</h3>
+<p>
+Access our <strong>digital learning resources</strong>, guides, and training materials designed to help 
+you learn faster and build your own business in Uganda.
+</p>
+</div>
+
+<div class="card">
+<img src="https://img.icons8.com/color/60/combo-chart.png">
+<h3>Business Development & Startup Support</h3>
+<p>
+We support entrepreneurs with <strong>business development services in Kampala</strong>, including branding, 
+marketing strategies, packaging, and guidance on how to start a small business in Uganda.
+</p>
+</div>
+
+</div>
+</section>
+<section id="impact">
+  <h2 style="text-align:center;">Our Impact</h2>
+  <p style="text-align:center; max-width:700px; margin:auto;">
+    We are committed to transforming lives through practical skills training and entrepreneurship. 
+    Here is the impact we’ve created so far across Uganda.
+  </p>
+
+  <div class="grid">
+
+    <div class="card" style="text-align:center;">
+      <div class="counter" data-target="1011">0</div>
+      <h3>Youth Trained</h3>
+      <p>Young people equipped with hands-on skills for employment and self-reliance.</p>
+    </div>
+
+    <div class="card" style="text-align:center;">
+      <div class="counter" data-target="620">0</div>
+      <h3>School Dropouts Empowered</h3>
+      <p>Given a second chance through vocational and entrepreneurship training.</p>
+    </div>
+
+    <div class="card" style="text-align:center;">
+      <div class="counter" data-target="140">0</div>
+      <h3>Businesses Started</h3>
+      <p>Graduates who launched income-generating businesses after training.</p>
+    </div>
+
+    <div class="card" style="text-align:center;">
+      <div class="counter" data-target="65">0</div>
+      <h3>Communities Reached</h3>
+      <p>Urban and rural communities impacted through outreach programs.</p>
+    </div>
+
+  </div>
+<div style="margin-top:40px;">
+  <h3 style="text-align:center;">Impact Analytics</h3>
+
+  <div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center;">
+
+    <div class="card" style="flex:1 1 300px;">
+      <canvas id="impactChart"></canvas>
+    </div>
+    <div class="card" style="flex:1 1 300px;">
+      <canvas id="growthChart"></canvas>
+    </div>
+
+  </div>
+</div>
+  <br><br>
+
+  <h3 style="text-align:center;">Success Stories</h3>
+
+  <div class="grid">
+
+    <div class="card">
+      <p>
+        "After attending the training, I started my juice business and now earn daily income."
+      </p>
+      <b>- Sarah, Kampala</b>
+    </div>
+
+    <div class="card">
+      <p>
+        "I learned graphic design and now get clients online. This program changed my life."
+      </p>
+      <b>- Brian, Mukono</b>
+    </div>
+
+    <div class="card">
+      <p>
+        "The entrepreneurship training helped me turn my idea into a real business."
+      </p>
+      <b>- Amina, Wakiso</b>
+    </div>
+
+  </div>
+
+  <br><br>
+
+  <div style="text-align:center;">
+    <button onclick="window.open('https://forms.gle/zLVse4FchGfx7zAY8')">
+      Join Our Programs
+    </button>
+  </div>
+</section>
+<section>
+<h2>Why Our Digital Skills Training in Kampala Stands Out</h2>
+<p>
+Unlike traditional training programs, our approach focuses on practical, hands-on learning that enables 
+participants to start earning immediately after training.
+</p>
+</section>
+<section id="courses">
+<h3>Courses We Offer</h3>
+<div style="display:flex;flex-wrap:wrap;gap:15px">
+<div class="course-category">
+<h4>Fast Food & Beverage</h4>
+<ul>
+<li>Juice Making</li>
+<li>Cakes & cookies(daddies)</li>
+<li>Coffee Making</li>
+<li>Bakery</li>
+</ul>
+</div>
+<div class="course-category">
+<h4>Digital Skills Training</h4>
+<ul>
+<li>Basic Computer literacy</li>
+<li>Graphic Designing and Digital Marketing</li>
+<li>Web building, and maintenance </li>
+</ul>
+</div>
+<div class="course-category">
+<h4>Agribusiness</h4>
+<ul>
+<li>Food Processing</li>
+<li>Coffee Products</li>
+<li>Animal feeds Production</li>
+</ul>
+</div>
+<div class="course-category">
+<h4>Beauty & Fashion</h4>
+<ul>
+<li>Hair Dressing</li>
+<li>Tailoring</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h3>OUR GALLERY</h3>
+<div class="gallery">
+<img src="https://pbs.twimg.com/media/Gxfxe3AWkAE6_u-.jpg">
+<img src="https://pbs.twimg.com/media/GQTJpdaWAAET72v.jpg">
+<img src="https://hrms.mubs.ac.ug/images/mubs-banner.jpg">
+<img src="https://pbs.twimg.com/media/GQTJpdRWgAA02fD.jpg">
+<img src="https://pbs.twimg.com/media/Gw8lYqOWoAANClr.jpg">
+<img src="https://aptnews.ug/wp-content/uploads/2024/10/mubs-1.jpg">
+<img src="https://scontent.febb9-1.fna.fbcdn.net/v/t1.6435-9/118881506_3120723671389883_1939408093589574927_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=2a1932&_nc_ohc=GRdgeTBnuOMQ7kNvwFnHfh1&_nc_oc=Adpy_xzLyOx6RjA_VJe2m3JdQAgqtqQMJukIkmE11oggGSKlEm_bHi0tGP9TEfJnsrQ&_nc_zt=23&_nc_ht=scontent.febb9-1.fna&_nc_gid=b9Rb_kGUn-miT2uVlK9sdg&_nc_ss=7a389&oh=00_Af3Q4NCTbli8iTVTNyi8Jo8DoqcIpKLJUCIJlwNRNm3q3A&oe=6A06DF1F">
+<img src="https://scontent.fnbo1-1.fna.fbcdn.net/v/t1.6435-9/89728094_2849152098485172_2114132071600357376_n.jpg?stp=dst-jpg_s590x590_tt6&_nc_cat=110&ccb=1-7&_nc_sid=13d280&_nc_ohc=Q5I8DvCrROcQ7kNvwGqjfEC&_nc_oc=Adp28sosi6nM6ea_qer3ThziY9nr9kLxofVm42ewqF86AJ-SzKcums_2k3JPcwcdaRw&_nc_zt=23&_nc_ht=scontent.fnbo1-1.fna&_nc_gid=7F1ZWe1cRN9IzaEc4kOsVg&_nc_ss=7a389&oh=00_Af2aitAry_NNK3Vql6zOYYhakccVE60Js7P2-IVTjh40NQ&oe=6A06FBD0">
+<img src="https://scontent.febb9-1.fna.fbcdn.net/v/t1.6435-9/89817876_2849149555152093_3882216231570243584_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=13d280&_nc_ohc=jlIGyuXL2QIQ7kNvwEro84I&_nc_oc=AdqaFbgIkmHgRLML8QEtnaVeci4NepEl8Ps5Kqn-smiIFXQ_HxpiRfYnFv-wrwdGq28&_nc_zt=23&_nc_ht=scontent.febb9-1.fna&_nc_gid=xrGRe7jX0AZmKjMdx-MM3A&_nc_ss=7a389&oh=00_Af3ke6Zz2b-m3DhA_4bBjOGn8AMw668BFJm3uvFazak2XA&oe=6A06E247">
+<img src="https://pbs.twimg.com/media/Gxv5rhiXEAAC8fM.jpg">
+</div>
+<section>
+<h3>Upcoming Digital Skills Trainings</h3>
+
+<div class="grid">
+<div class="card">
+<h2>Basic MS office application for Holiday Makers</h2>
+<p>Date: 15 June 2026</p>
+<p>Location: Kampala</p>
+</div>
+
+<div class="card">
+<h2>Graphic Designing</h2>
+<p>Date: 20 July 2026</p>
+<p>Location: Mukono</p>
+</div>
+
+<div class="card">
+<h3>Course Booking</h3>
+
+<p>CONTACT</p>
+
+<h2>+256 789 030 725<br><br> +256 730 918 810</h2>
+
+<button onclick="copyNumber()">Copy Number</button>
+
+</div>
+
+</section>
+<section id="funding">
+  <h2 style="text-align:center;">Partner With Us & Fund Youth Empowerment</h2>
+
+  <p style="text-align:center; max-width:800px; margin:auto;">
+    Ezeyouth Empowerment Uganda is committed to equipping youth and women with practical,
+    income-generating skills. We partner with organizations, NGOs, and individuals to expand
+    access to training and create sustainable livelihoods.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>🎯 Why Support Us?</h3>
+      <ul>
+        <li>Empower unemployed youth with real skills</li>
+        <li>Support women-led businesses</li>
+        <li>Create sustainable income opportunities</li>
+        <li>Drive community development in Uganda</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>📊 Our Impact</h3>
+      <p><b>1000+ Youth Trained</b></p>
+      <p><b>600+ School Dropouts Empowered</b></p>
+      <p><b>140+ Businesses Started</b></p>
+      <p><b>60+ Communities Reached</b></p>
+    </div>
+
+    <div class="card">
+      <h3>🤝 Partnership Opportunities</h3>
+      <ul>
+        <li>Fund a training cohort</li>
+        <li>Sponsor equipment & materials</li>
+        <li>Support women empowerment programs</li>
+        <li>Collaborate on community outreach</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <br><br>
+
+  <h3 style="text-align:center;">📄 Project Proposal</h3>
+  <p style="text-align:center;">
+    Learn more about our mission, strategy, and funding needs.
+  </p>
+
+  <div style="text-align:center;">
+   <a href="https://drive.google.com/file/d/15vY3pd7f24h2hPp9wDMCagAss618Mtwi/view?usp=drive_link" target="_blank">
+  <button>📄 View / Download Our Proposal</button>
+</a>
+  </div>
+
+  <br><br>
+
+  <h3 style="text-align:center;">💰 Support Our Work</h3>
+
+  <div style="text-align:center;">
+    <button onclick="openPaymentModal()" style="padding:15px 25px; font-size:16px;">
+      Donate Now
+    </button>
+  </div>
+
+  <br><br>
+
+  <h3 style="text-align:center;">📬 Become a Partner</h3>
+
+  <div class="forms-container">
+    <form action="https://formsubmit.co/partnerships.ezeyouth@gmail.com" method="POST">
+      
+      <input type="text" name="name" placeholder="Organization / Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+
+      <select name="interest">
+        <option value="">Select Interest</option>
+        <option>Fund Training Program</option>
+        <option>Sponsor Equipment</option>
+        <option>Partner Organization</option>
+        <option>General Support</option>
+      </select>
+
+      <textarea name="message" placeholder="Tell us how you'd like to support"></textarea>
+
+      <button type="submit">Submit Partnership Request</button><a href="https://drive.google.com/file/d/15vY3pd7f24h2hPp9wDMCagAss618Mtwi/view?usp=sharing" target="_blank">
+  <button>📄 View / Download Our Proposal</button>
+</a>
+
+      <input type="hidden" name="_subject" value="🤝 New Partnership Inquiry">
+      <input type="hidden" name="_captcha" value="false">
+
+    </form>
+  </div>
+
+  <br><br>
+
+  <div style="text-align:center;">
+    <p><b>📧 Email:</b> partnerships.ezeyouth@gmail.com</p>
+    <p><b>📞 Phone:</b> +256 789 030 725</p>
+  </div>
+
+</section>
+</section>
+<section>
+<a href="https://ezekielgraphicsmedia.blogspot.com" target="_blank">Our Blog</a>
+<section id="blog">
+  <h2>Latest Training Tips & Business Ideas in Uganda</h2>
+</section>
+  <div class="grid">
+
+    <div class="card">
+      <h3>How to Start a Small Business in Uganda</h3>
+      <p>Learn step-by-step how to start a profitable business with little capital.</p>
+      <a href="#" class="read-more">Read More</a>
+    </div>
+
+    <div class="card">
+      <h3>Top Digital Skills That Make Money in Kampala</h3>
+      <p>Discover the most in-demand skills like graphic design and digital marketing.</p>
+      <a href="#" class="read-more">Read More</a>
+    </div>
+
+    <div class="card">
+      <h3>How Youth Can Earn Online in Uganda</h3>
+      <p>Simple ways to start earning using your phone or laptop.</p>
+      <a href="#" class="read-more">Read More</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+   <section class="card">
+    <a href="https://forms.gle/z6BpUp8kgUTX3bnF8" target="_blank" style="text-decoration:none">
+      <button type="button" style="width:100%; font-size:18px; padding:15px; font-weight:bold;">
+        Click to Open Registration Form
+
+      </button>
+    </a>
+  </section>
+<h2>Contact Us</h2>
+<section class="card">
+<form action="https://formsubmit.co/partnerships.ezeyouth@gmail.com" method="POST">
+
+  <input type="email" name="email" placeholder="Enter your email" required>
+  
+  <textarea name="message" placeholder="Your message"></textarea>
+
+  
+  <input type="hidden" name="_subject" value="New Website Contact!">
+  <input type="hidden" name="_captcha" value="false">
+
+  <button type="submit">Send</button>
+</form>
+</section>
+</section>
+
+<section id="why-us">
+<h2 style="text-align:center">Why Choose Ezeyouth Empowerment</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>💻 Practical Digital Skills Training</h3>
+<p>We focus on hands-on digital skills like graphic design, digital marketing, and web development. You learn by doing real projects, not just theory.</p>
+</div>
+
+<div class="card">
+<h3>💰 Skills That Generate Income</h3>
+<p>Our training is designed to help you start earning immediately—through freelancing, employment, or starting your own digital business.</p>
+</div>
+
+<div class="card">
+<h3>🎯 Beginner-Friendly Learning</h3>
+<p>No prior experience? No problem. Our programs guide you step-by-step from beginner to skilled professional.</p>
+</div>
+
+<div class="card">
+<h3>🚀 Real-World Business Guidance</h3>
+<p>We teach you how to market yourself, get clients, and grow your income in the digital space.</p>
+</div>
+
+<div class="card">
+<h3>📍 Accessible & Affordable Training</h3>
+<p>Our programs are designed to be flexible and affordable for youth and women across Uganda.</p>
+</div>
+
+<div class="card">
+<h3>🤝 Ongoing Support & Mentorship</h3>
+<p>We continue supporting you even after training to help you grow your career or business.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>OUR PARTNERS</h2>
+
+<div class="grid">
+<div class="card"><img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/91363d0f19da1c2ae9ef682c88a8b3e3_45d2d17e-44c9-4435-b455-b7a5e31a0615_thumb.webp?ts=1773672065" style="width:40%">Makerere University Business School.(EIIC & ICT Center)</div>
+
+<div class="card">Youth Organizations</div>
+<div class="card">Community Groups</div>
+<div class="card">Women's Associations</div>
+<div class="card">Local Businesses</div>
+<div class="card"><img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/9b2e20b2e6bbcaf3bb355389177ab8af_310a574b-bc28-4f67-bf01-76efb52aed4f_thumb.webp?ts=1773138191" style="width:40%">Ezekiel Graphics Media.</div>
+
+</div>
+
+</section>
+
+<section id="team-card">
+  <h2 style="text-align:center;">Meet Our Team</h2>
+
+  <div class="grid">
+
+    <div class="team-card" style="text-align:center;">
+      <img src="" style="border-radius:50%; margin-bottom:10px;">
+      <h3>Joshua Joseph Kiwanuka</h3>
+      <p><b>Founder & General Overseer</b></p>
+      <p>Passionate about empowering youth with practical business and digital skills.</p>
+    </div>
+
+    <div class="team-card">
+      <img src="" style="border-radius:50%; margin-bottom:10px;">
+      <h3>Alton Mayanja</h3>
+      <p><b>Training Coordinator</b></p>
+      <p>Ensures smooth delivery of all training programs and community outreach.</p>
+    </div>
+
+     <div class="team-card">
+      <img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/89eaa8046e43b33d0b99d84d565bf822_859c2527-b1b6-434a-8940-ce8573c13a6f_thumb.webp?ts=1775556161" style="border-radius:50%; margin-bottom:10px;">
+      <h3>Ezekiel Ssekinobe</h3>
+      <p><b>Graphic Designer and Lead Trainer</b></p>
+      <p>Ensures smooth delivery of all training programs and community outreach.</p>
+    </div>
+
+
+    <div class="team-card" style="text-align:center;">
+      <img src="https://via.placeholder.com/120" style="border-radius:50%; margin-bottom:10px;">
+      <h3>Godwin Tukashaba</h3>
+      <p><b>Digital Skills Trainer</b></p>
+      <p>Specializes in graphic design, marketing, and online business tools.</p>
+    </div>
+
+  </div>
+</section>
+<section style="text-align:center; background:#ff6600; color:white;">
+<h2>Ready to Start Your Journey?</h2>
+<p>Join hundreds of youth building businesses today.</p>
+<button onclick="window.open('https://forms.gle/z6BpUp8kgUTX3bnF8')">Register Now</button>
+</section>
+<section>
+<h2>Support Our Work</h2>
+<p>Your support helps us train more youth and women with marketing and graphic design skills.</p>
+
+<button id="donateBtn" style="width:200px; padding:12px; background:#07690D; color:white; border:none; border-radius:5px; cursor:pointer;">
+  Support a Project
+</button><a href="https://drive.google.com/file/d/15vY3pd7f24h2hPp9wDMCagAss618Mtwi/view?usp=sharing" target="_blank">
+  <button>📄 View / Download Our Proposal</button>
+</a>
+
+
+<div id="donateModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); justify-content:center; align-items:center; z-index:2000;">
+  <div style="background:white; padding:30px; border-radius:10px; text-align:center; max-width:400px; width:90%;">
+    <h3>Choose Payment Method</h3>
+    <button onclick="donate('mobile')" style="margin:10px; padding:12px 20px; background:#25D366; color:white; border:none; border-radius:5px; cursor:pointer;">Mobile Money</button>
+    <button onclick="donate('card')" style="margin:10px; padding:12px 20px; background:#0070BA; color:white; border:none; border-radius:5px; cursor:pointer;">Visa / Card</button>
+    <br><br>
+    <button onclick="closeModal()" style="padding:8px 16px; border:none; background:#500202; color:white; border-radius:5px; cursor:pointer;">Cancel</button>
+  </div>
+<a href="https://drive.google.com/file/d/15vY3pd7f24h2hPp9wDMCagAss618Mtwi/view?usp=drive_link" target="_blank">
+  <button>📄 View / Download Our Proposal</button>
+</a>
+</section>
+
+
+<script>
+
+  
+const modal = document.getElementById('donateModal');
+document.getElementById('donateBtn').addEventListener('click', () => {
+  modal.style.display = 'flex';
+});
+
+function closeModal(){
+  modal.style.display = 'none';
+}
+
+
+function donate(method){
+  if(method === 'mobile'){
+    window.open('https://mtnmoney.co.ug/pay?number=+256789030725&amount=100USD', '_blank');
+  } else if(method === 'card'){
+    window.open('https://www.paypal.com/donate?hosted_button_id=YOUR_BUTTON_ID', '_blank');
+  }
+  closeModal();
+}
+</script>
+<section id="about-vision-mission">
+   <div class="avm-box center-box">
+      <h3><strong>Privacy Policy</strong></h3>
+      <p>
+       Ezeyouth Empowerment Uganda respects your privacy. We collect basic information such as name and email when you contact or register on our site.
+
+We use this information only to communicate and improve our services.
+
+We may use third-party services like Google AdSense which use cookies to serve ads based on user interests.
+
+By using our website, you consent to our privacy policy.
+      </p>
+    </div>
+
+<section id="newsletter" style="background:#003C50; color:white; padding:50px 10%; text-align:center; border-radius:8px; margin-bottom:20px;">
+  <h3>Subscribe to Our Newsletter</h3>
+  <p>Stay updated with the latest trainings, events, and entrepreneurship tips from Ezeyouth Empowerment Uganda.</p>
+<form action="https://formsubmit.co/partnerships.ezeyouth@gmail.com" method="POST">
+  
+  <input type="email" name="email" placeholder="Enter your email" required>
+
+  <button type="submit">Subscribe</button>
+
+ 
+  <input type="hidden" name="_subject" value="📩 New Newsletter Subscriber">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_template" value="table">
+
+ 
+  <input type="hidden" name="_autoresponse" value="Thank you for subscribing to Ezeyouth Empowerment! We’ll keep you updated.">
+
+</form>
+  <p id="newsletterStatus" style="margin-top:15px;"></p>
+</section>
+
+<iframe class="map" src="https://www.google.com/maps?q=Makerere+University+Business+School+Nakawa+Kampala&output=embed"></iframe>
+
+<footer>
+<div>© 2026 Ezeyouth Empowerment Uganda. All rights reserved.</div>
+<div class="socials">
+<a href="https://facebook.com" target="_blank"><img src="https://img.icons8.com/color/48/000000/facebook-new.png" alt="Facebook"/>
+<a href="https://instagram.com" target="_blank"><img src="https://img.icons8.com/color/48/000000/instagram-new.png" alt="Instagram"/>
+<a href="https://whatsapp.com" target="_blank"><img src="https://img.icons8.com/color/48/000000/whatsapp.png" alt="WhatsApp"/>
+<a href="https://tiktok.com" target="_blank"><img src="https://img.icons8.com/color/48/000000/tiktok.png" alt="TikTok"/>
+<a href="https://linkedin.com" target="_blank"><img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="Linkedin"/>
+<a href="https://x.com" target="_blank"><img src="https://img.icons8.com/color/48/000000/twitter.png" alt="Twitter"/>
+<div class="marquee">
+  <div class="marquee-logo">
+    <img src="https://d1csarkz8obe9u.cloudfront.net/posterpreviews/9b2e20b2e6bbcaf3bb355389177ab8af_310a574b-bc28-4f67-bf01-76efb52aed4f_thumb.webp?ts=1773138191">
+  </div>
+  <div class="marquee-wrapper">
+    <div class="marquee-text">
+  EzeYouth Empowerment Uganda is a youth- and women-focused initiative dedicated to empowering individuals with practical, income-generating skills and entrepreneurial knowledge. Our mission is to bridge the gap between education and employment by equipping young people and women with hands-on skills that enable them to create sustainable businesses and improve their livelihoods.
+
+In many communities across Uganda, young people face unemployment and limited access to practical training opportunities. EzeYouth Empowerment Uganda was established to respond to this challenge by offering affordable, practical, and accessible training programs that focus on real-life business skills. Rather than focusing only on theory, we emphasize learning by doing, ensuring that every participant leaves our training with the confidence and knowledge to start or grow a business.
+
+Our training programs cover a wide range of fields, including fast food production, beverage processing, agribusiness, household product manufacturing, beauty and fashion skills, and small-scale entrepreneurship. These programs are carefully designed to help participants transform simple ideas into profitable ventures using locally available resources.
+
+At EzeYouth Empowerment Uganda, we believe that skills are the foundation of economic independence. When individuals acquire practical skills, they gain the ability to support their families, create jobs for others, and contribute to community development. Beyond technical training, we also provide guidance in business planning, branding, packaging, marketing, and financial management to ensure participants successfully run and sustain their enterprises.
+
+We actively collaborate with youth groups, women’s associations, schools, community organizations, and development partners to deliver training programs that reach underserved communities. Through these partnerships, we expand opportunities for individuals who might otherwise lack access to entrepreneurship training.
+
+Since its establishment, EzeYouth Empowerment Uganda has trained numerous participants and inspired many to start small businesses in areas such as juice production, bakery, liquid detergents, food processing, tailoring, and other income-generating activities. Many of our trainees have gone on to become entrepreneurs who not only earn a living but also create employment opportunities within their communities.
+
+Our vision is to build a future where every young person and woman has the opportunity to acquire practical skills, start a business, and achieve economic independence. We remain committed to expanding our programs, reaching more communities, and supporting the next generation of African entrepreneurs.
+
+At EzeYouth Empowerment Uganda, we believe that skills create opportunity, opportunity creates income, and income transforms lives.
+    </div>
+  </div>
+</div>
+</div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/256789030725" target="_blank">
+<img src="https://img.icons8.com/color/48/000000/whatsapp.png">
+</a>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+
+  document.querySelectorAll(".counter").forEach(counter => {
+    let count = 0;
+    const target = +counter.dataset.target;
+    const increment = target / 100;
+
+    function update() {
+      if (count < target) {
+        count += increment;
+        counter.innerText = Math.ceil(count);
+        setTimeout(update, 20);
+      } else {
+        counter.innerText = target;
+      }
+    }
+    update();
+  });
+
+ setTimeout(() => {
+  counter.innerText = 0;
+  count = 0;
+  updateCounter();
+}, 2000);
+  window.addEventListener("scroll", () => {
+    const header = document.getElementById("header");
+    if (window.scrollY > 50) header.classList.add("scrolled");
+    else header.classList.remove("scrolled");
+  });
+
+
+  const hero = document.querySelector(".hero");
+  const images = [
+    "https://pbs.twimg.com/media/GQTJpdaWAAET72v.jpg",
+    "https://pbs.twimg.com/media/GSYC90lXAAAmeyM.jpg"
+  ];
+
+  let i = 0;
+  function changeHero() {
+    hero.style.backgroundImage =
+      `linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(${images[i]})`;
+    i = (i + 1) % images.length;
+  }
+  changeHero();
+  setInterval(changeHero, 4000);
+  
+
+ 
+  const cookieBox = document.getElementById("cookie-consent");
+
+  if (!localStorage.getItem("cookieConsent")) {
+    cookieBox.style.display = "flex";
+  } else {
+    cookieBox.style.display = "none";
+  }
+
+  window.acceptCookies = function () {
+    localStorage.setItem("cookieConsent", "accepted");
+    cookieBox.style.display = "none";
+  };
+
+  window.rejectCookies = function () {
+    localStorage.setItem("cookieConsent", "rejected");
+    cookieBox.style.display = "none";
+  };
+
+  
+  window.handleSearch = function () {
+    const input = document.getElementById("searchInput");
+    const query = input.value.trim();
+    if (!query) return;
+
+    let searches = JSON.parse(localStorage.getItem("ezeyouth_searches")) || [];
+
+    searches.push({
+      keyword: query,
+      time: new Date().toLocaleString()
+    });
+
+    localStorage.setItem("ezeyouth_searches", JSON.stringify(searches));
+
+    alert("Search saved!");
+    input.value = "";
+  };
+
+
+  function updateClock() {
+    const now = new Date();
+
+    const date = now.toLocaleDateString("en-UG", {
+      weekday: 'short',
+      year: 'numeric',
+      month: 'short',
+      day: 'numeric'
+    });
+
+    const time = now.toLocaleTimeString("en-UG");
+
+    const hour = now.getHours();
+
+    let greeting = "";
+    if (hour < 12) greeting = "Good Morning ☀️";
+    else if (hour < 18) greeting = "Good Afternoon 🌤️";
+    else greeting = "Good Evening 🌙";
+
+    document.getElementById("clock-date").innerHTML = date + " | " + time;
+    document.getElementById("greeting").innerHTML = greeting;
+  }
+
+  setInterval(updateClock, 1000);
+  updateClock();
+
+  
+  const modal = document.getElementById('donateModal');
+  const donateBtn = document.getElementById('donateBtn');
+
+  if (donateBtn) {
+    donateBtn.addEventListener('click', () => {
+      modal.style.display = 'flex';
+    });
+  }
+
+  window.closeModal = function () {
+    modal.style.display = 'none';
+  };
+
+  window.donate = function (method) {
+    if (method === 'mobile') {
+      window.open('https://mtnmoney.co.ug/pay?number=+256789030725&amount=100USD', '_blank');
+    } else if (method === 'card') {
+      window.open('https://www.paypal.com/donate?hosted_button_id=YOUR_BUTTON_ID', '_blank');
+    }
+    closeModal();
+  };
+
+});
+</script>
+<div id="paymentModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); justify-content:center; align-items:center; z-index:3000;">
+  <div style="background:white; padding:25px; border-radius:10px; text-align:center; width:90%; max-width:400px;">
+    
+    <h3>Complete Registration Payment</h3>
+
+    <input type="number" id="amount" placeholder="Enter Amount (UGX)" style="width:100%; padding:10px; margin:10px 0;">
+    
+    <select id="paymentMethod" style="width:100%; padding:10px; margin:10px 0;">
+      <option value="">Select Method</option>
+      <option value="mtn">MTN MoMo</option>
+    </select>
+
+    <button onclick="payNow()" style="width:100%; margin-top:10px;">Proceed to Pay</button>
+    
+    <br><br>
+    <button onclick="closePaymentModal()" style="background:red;">Cancel</button>
+
+  </div>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const ctx1 = document.getElementById('impactChart').getContext('2d');
+  new Chart(ctx1, {
+    type: 'bar',
+    data: {
+      labels: ['Youth Trained', 'Dropouts', 'Businesses', 'Communities'],
+      datasets: [{
+        label: 'Impact Data',
+        data: [1011, 620, 140, 65],
+        borderWidth: 1
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: { display: false }
+      },
+      scales: {
+        y: { beginAtZero: true }
+      }
+    }
+  });
+
+ 
+  const ctx2 = document.getElementById('growthChart').getContext('2d');
+  new Chart(ctx2, {
+    type: 'line',
+    data: {
+      labels: ['2022', '2023', '2024', '2025', '2026'],
+      datasets: [{
+        label: 'Youth Trained Growth',
+        data: [120, 250, 480, 800, 1011],
+        fill: false,
+        tension: 0.3
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: { display: true }
+      }
+    }
+  });
+
+});
+</script>
+</body>
+</html>
